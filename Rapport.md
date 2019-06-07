@@ -8,5 +8,5 @@ Nous avons choisi de réaliser un "snake like", le serpent sera composé de plus
 
 ### interface Handler
 Nous avons choisi de réaliser une interface Handler pour que le code soit plus facile à réalisé , ainsi toutes class implémentant cette interface est un Handler. 
-## interface Eatable
+## interface Edible
 Chaque objet pouvant être manger implémente cette interface, elle force ainsi les class qui l'implémente à posséder le minimum de fonction requis pour passer dans notre chaîne de responsabilité
