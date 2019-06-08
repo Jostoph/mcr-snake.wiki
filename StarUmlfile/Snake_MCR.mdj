@@ -311,7 +311,7 @@
 											"top": 318,
 											"width": 110.931640625,
 											"height": 13,
-											"text": "+next: Boxable",
+											"text": "+next: Handle",
 											"horizontalAlignment": 0
 										},
 										{
@@ -328,7 +328,7 @@
 											"top": 333,
 											"width": 110.931640625,
 											"height": 13,
-											"text": "+previous: Boxable",
+											"text": "+previous: Handle",
 											"horizontalAlignment": 0
 										}
 									],
@@ -488,7 +488,7 @@
 											"top": 164,
 											"width": 110.1953125,
 											"height": 13,
-											"text": "Boxable"
+											"text": "Handle"
 										},
 										{
 											"_type": "LabelView",
@@ -561,11 +561,47 @@
 									"model": {
 										"$ref": "AAAAAAFrMMDi4/pEFRo="
 									},
+									"subViews": [
+										{
+											"_type": "UMLOperationView",
+											"_id": "AAAAAAFrNu719fORDSg=",
+											"_parent": {
+												"$ref": "AAAAAAFrMMDi5PpNr3o="
+											},
+											"model": {
+												"$ref": "AAAAAAFrNu71xPOOaGc="
+											},
+											"font": "Arial;13;0",
+											"left": 549,
+											"top": 187,
+											"width": 110.1953125,
+											"height": 13,
+											"text": "+setNext(Handler)",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "AAAAAAFrNu8eqfQSpCk=",
+											"_parent": {
+												"$ref": "AAAAAAFrMMDi5PpNr3o="
+											},
+											"model": {
+												"$ref": "AAAAAAFrNu8eevQPiAw="
+											},
+											"font": "Arial;13;0",
+											"left": 549,
+											"top": 202,
+											"width": 110.1953125,
+											"height": 13,
+											"text": "+Handle(Request)",
+											"horizontalAlignment": 0
+										}
+									],
 									"font": "Arial;13;0",
 									"left": 544,
 									"top": 182,
 									"width": 120.1953125,
-									"height": 10
+									"height": 38
 								},
 								{
 									"_type": "UMLReceptionCompartmentView",
@@ -4159,7 +4195,7 @@
 											"top": 284,
 											"width": 110.1953125,
 											"height": 13,
-											"text": "Boxable"
+											"text": "Handle"
 										},
 										{
 											"_type": "LabelView",
@@ -4232,11 +4268,47 @@
 									"model": {
 										"$ref": "AAAAAAFrMMDi4/pEFRo="
 									},
+									"subViews": [
+										{
+											"_type": "UMLOperationView",
+											"_id": "AAAAAAFrNu71+/Oae8M=",
+											"_parent": {
+												"$ref": "AAAAAAFrNuTBAurAYJ0="
+											},
+											"model": {
+												"$ref": "AAAAAAFrNu71xPOOaGc="
+											},
+											"font": "Arial;13;0",
+											"left": 1309,
+											"top": 307,
+											"width": 110.1953125,
+											"height": 13,
+											"text": "+setNext(Handler)",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "AAAAAAFrNu8erfQbjyA=",
+											"_parent": {
+												"$ref": "AAAAAAFrNuTBAurAYJ0="
+											},
+											"model": {
+												"$ref": "AAAAAAFrNu8eevQPiAw="
+											},
+											"font": "Arial;13;0",
+											"left": 1309,
+											"top": 322,
+											"width": 110.1953125,
+											"height": 13,
+											"text": "+Handle(Request)",
+											"horizontalAlignment": 0
+										}
+									],
 									"font": "Arial;13;0",
 									"left": 1304,
 									"top": 302,
 									"width": 120.1953125,
-									"height": 10
+									"height": 38
 								},
 								{
 									"_type": "UMLReceptionCompartmentView",
@@ -5650,7 +5722,7 @@
 					"_parent": {
 						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
 					},
-					"name": "Boxable",
+					"name": "Handle",
 					"ownedElements": [
 						{
 							"_type": "UMLAssociation",
@@ -5681,6 +5753,44 @@
 								"aggregation": "composite",
 								"multiplicity": "1"
 							}
+						}
+					],
+					"operations": [
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAFrNu71xPOOaGc=",
+							"_parent": {
+								"$ref": "AAAAAAFrMMDi4/pEFRo="
+							},
+							"name": "setNext",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAFrNu8QJPPg4rI=",
+									"_parent": {
+										"$ref": "AAAAAAFrNu71xPOOaGc="
+									},
+									"name": "Handler"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAFrNu8eevQPiAw=",
+							"_parent": {
+								"$ref": "AAAAAAFrMMDi4/pEFRo="
+							},
+							"name": "Handle",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAFrNu8yg/Rqvvs=",
+									"_parent": {
+										"$ref": "AAAAAAFrNu8eevQPiAw="
+									},
+									"name": "Request"
+								}
+							]
 						}
 					]
 				},
