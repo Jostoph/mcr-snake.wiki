@@ -1596,7 +1596,7 @@
 											"top": 668,
 											"width": 156.41259765625,
 											"height": 13,
-											"text": "+HasSameColor(Color)",
+											"text": "#HasSameColor(Color)",
 											"horizontalAlignment": 0
 										}
 									],
@@ -6091,6 +6091,7 @@
 								"$ref": "AAAAAAFrMNwN7vyMRFw="
 							},
 							"name": "HasSameColor",
+							"visibility": "protected",
 							"parameters": [
 								{
 									"_type": "UMLParameter",
