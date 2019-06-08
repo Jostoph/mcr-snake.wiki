@@ -234,7 +234,7 @@
 											"_parent": {
 												"$ref": "AAAAAAFrMLJ02/i+MIw="
 											},
-											"font": "Arial;13;1",
+											"font": "Arial;13;3",
 											"left": 549,
 											"top": 295,
 											"width": 110.931640625,
@@ -1180,7 +1180,7 @@
 											"_parent": {
 												"$ref": "AAAAAAFrMNLqoftYjmw="
 											},
-											"font": "Arial;13;1",
+											"font": "Arial;13;3",
 											"left": 357,
 											"top": 455,
 											"width": 100.80712890625,
@@ -5676,7 +5676,8 @@
 								}
 							]
 						}
-					]
+					],
+					"isAbstract": true
 				},
 				{
 					"_type": "UMLInterface",
@@ -6027,7 +6028,8 @@
 								}
 							]
 						}
-					]
+					],
+					"isAbstract": true
 				},
 				{
 					"_type": "UMLClass",
