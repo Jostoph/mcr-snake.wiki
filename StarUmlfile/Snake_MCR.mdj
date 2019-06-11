@@ -7244,7 +7244,7 @@
 											"model": {
 												"$ref": "AAAAAAFrSIVKwUd/GRU="
 											},
-											"font": "Arial;13;0",
+											"font": "Arial;13;2",
 											"left": 1437,
 											"top": 863,
 											"width": 161.509765625,
@@ -11204,7 +11204,8 @@
 									},
 									"direction": "return"
 								}
-							]
+							],
+							"isAbstract": true
 						}
 					],
 					"literals": [
