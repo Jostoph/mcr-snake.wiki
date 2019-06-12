@@ -21,3 +21,11 @@ Une requête est une interface de ce qui peut être passé par la chaîne.
 
 ### Class Food
 Chaque objet pouvant être mangé est une food. Elle est composée d'un handler (qui sera utilisé dans la chaîne si mangé), et d'une coordinate pour la positionner sur le terrain.
+
+### Déplacements
+Afin de gérer les mouvements du snake, nous avons une liste de positions dans le SnakeManager. Dans l'ordre, chaque position correspond à un noeud. De manière générale, on peut imaginer cette liste comme l'historique de où s'est trouvé la tête à un instant donné.
+
+Si on désire ajouter ou supprimer des noeuds, on va ajouter (devant) une nouvelle coordonnée ou retirer la finale.
+
+## Conclusion
+todo
