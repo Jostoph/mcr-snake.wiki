@@ -1,5 +1,7 @@
 # Chain of Responsibility Snake
 
+> Fournier Robin, Gabrielli Alexandre, Mbassi Vladimir, Póvoa Tiago,  Rouff Soit Rueff Christoph, 
+
 ## introduction
 Nous avons choisi de réaliser un "snake like", le serpent sera composé de plusieurs éléments qui correspondront à des Handlers, la tête du serpent sera l'entrée de notre chaîne de responsabilité; lorsqu'un objet entre dans la tête du serpent il entre en même temps dans la chaîne de responsabilité. 
 
