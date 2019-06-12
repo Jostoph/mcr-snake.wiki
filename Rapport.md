@@ -6,7 +6,7 @@
 ## introduction
 Nous avons choisi de réaliser un "snake like", le serpent sera composé de plusieurs éléments qui correspondront à des Handlers, la tête du serpent sera l'entrée de notre chaîne de responsabilité; lorsqu'un objet entre dans la tête du serpent il entre en même temps dans la chaîne de responsabilité. 
 
-## Rappel du modèle
+## Rappel du modèle
 La chaîne de responsabilité est un modèle comportementale. Il laisse passer des requêtes au travers de Handlers. Chaque maillon de la chaîne est responsable de décider si refuser la requête ou la transmettre plus loin.
 
 ## Choix d’implémentation
