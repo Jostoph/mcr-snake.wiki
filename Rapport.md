@@ -27,5 +27,8 @@ Afin de gérer les mouvements du snake, nous avons une liste de positions dans l
 
 Si on désire ajouter ou supprimer des noeuds, on va ajouter (devant) une nouvelle coordonnée ou retirer la finale.
 
+## Problèmes rencontrés
+Séparer correctement le modèle de l'affichage. Affichage en Swing.
+
 ## Conclusion
 todo
