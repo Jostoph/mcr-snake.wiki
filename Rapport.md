@@ -11,5 +11,8 @@ Nous avons choisi de réaliser une interface Handler pour que le code soit plus 
 
 Puis, afin de limiter la duplication de code, nous avons implémenté une base class SnakeSegment. Tous les types de segments tel que head, tail, et les segments qui gèrent les couleurs héritent de ça.
 
+### interface Request
+Une requête est une interface de ce qui peut être passé par la chaîne. 
+
 ### class Food
 Chaque objet pouvant être mangé est une food. Elle est composée d'un handler (qui sera utilisé dans la chaîne si mangé), et d'une coordinate pour la positionner sur le terrain.
