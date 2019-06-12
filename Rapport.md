@@ -6,8 +6,10 @@
 ## introduction
 Nous avons choisi de réaliser un "snake like", le serpent sera composé de plusieurs éléments qui correspondront à des Handlers, la tête du serpent sera l'entrée de notre chaîne de responsabilité; lorsqu'un objet entre dans la tête du serpent il entre en même temps dans la chaîne de responsabilité. 
 
+## Rappel du modèle
+La chaîne de responsabilité est un modèle comportementale. Il laisse passer des requêtes au travers de Handlers. Chaque maillon de la chaîne est responsable de décider si refuser la requête ou la transmettre plus loin.
 
-## choix d’implémentation
+## Choix d’implémentation
 
 ### interface DoubleLinkedHandler
 Nous avons choisi de réaliser une interface Handler pour que le code soit plus facile à réalisé , ainsi toutes class implémentant cette interface est un Handler. 
