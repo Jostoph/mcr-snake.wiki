@@ -6,7 +6,10 @@ Nous avons choisi de réaliser un "snake like", le serpent sera composé de plus
 
 ## choix d’implémentation
 
-### interface Handler
+### interface DoubleLinkedHandler
 Nous avons choisi de réaliser une interface Handler pour que le code soit plus facile à réalisé , ainsi toutes class implémentant cette interface est un Handler. 
-### interface Edible
-Chaque objet pouvant être manger implémente cette interface, elle force ainsi les class qui l'implémente à posséder le minimum de fonction requis pour passer dans notre chaîne de responsabilité
+
+Puis, afin de limiter la duplication de code, nous avons implémenté une base class SnakeSegment. Tous les types de segments tel que head, tail, et les segments qui gèrent les couleurs héritent de ça.
+
+### class Food
+Chaque objet pouvant être mangé est une food. Elle est composée d'un handler (qui sera utilisé dans la chaîne si mangé), et d'une coordinate pour la positionner sur le terrain.
